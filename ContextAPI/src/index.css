@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+.light{
+    background-color: lightseagreen;
+}
+.dark{
+    background-color: darkslategray;
+}

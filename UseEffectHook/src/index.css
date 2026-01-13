@@ -1,0 +1,13 @@
+body{
+  background-color: #000;
+  color: #fff;
+  
+}
+
+button{
+  padding: 10px 30px;
+  outline: none;
+  cursor: pointer;
+  margin-right: 10px;
+  border-radius: 50px;
+}
